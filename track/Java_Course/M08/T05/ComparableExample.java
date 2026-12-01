@@ -13,13 +13,16 @@ public class ComparableExample {
         studentList.add(new Student(89, "Yash", 11));
 
         System.out.println("Student List Before Sorting:");
-        System.out.println(studentList);
-        System.out.println();
+        for (Student student : studentList) {
+            System.out.println(student);
+        }
 
         // Collections.sort(studentList); // normal sort method throws ClassCastException
         Collections.sort(studentList); // But after overriding compareTo() method sort method sort the objects based on the overriden data
         System.out.println("Student List After Sorting:");
-        System.out.println(studentList);
+        for (Student student : studentList) {
+            System.out.println(student);
+        }
 
     }
 }
