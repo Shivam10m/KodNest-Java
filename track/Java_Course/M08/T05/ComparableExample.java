@@ -28,6 +28,7 @@ public class ComparableExample {
 }
 
 class Student implements Comparable<Student> {
+//Comparable is used for natural ordering means providing default sorting order fro the specific class.
 
     int roll;
     String name;
